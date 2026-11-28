@@ -1,1 +1,4 @@
 /archive/
+/AGENTS.md
+.venv/
+__pycache__/

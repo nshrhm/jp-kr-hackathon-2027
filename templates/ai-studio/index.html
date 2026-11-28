@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>臨時バスをどこに出す？</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <span data-text="source"></span>
+      <select id="language" aria-label="言語 / 언어 / Language">
+        <option value="ja" lang="ja">日本語</option>
+        <option value="ko" lang="ko">한국어</option>
+        <option value="en" lang="en">English</option>
+      </select>
+    </header>
+    <h1 data-text="title"></h1>
+    <p class="lead" data-text="question"></p>
+    <table class="board">
+      <thead><tr>
+        <th scope="col" data-text="route"></th>
+        <th scope="col" data-text="waiting"></th>
+        <th scope="col" data-text="next"></th>
+      </tr></thead>
+      <tbody id="routes"></tbody>
+    </table>
+    <p class="note" data-text="assumption"></p>
+    <div class="choices">
+      <button type="button" id="chooseA" aria-pressed="false" data-text="chooseA"></button>
+      <button type="button" id="chooseB" aria-pressed="false" data-text="chooseB"></button>
+    </div>
+    <section id="comparison" hidden>
+      <h2 data-text="results"></h2>
+      <p id="selection" role="status"></p>
+      <table>
+        <thead><tr>
+          <th scope="col" data-text="route"></th>
+          <th scope="col" data-text="board"></th>
+          <th scope="col" data-text="saved"></th>
+        </tr></thead>
+        <tbody id="effects"></tbody>
+      </table>
+      <p class="note" data-text="formula"></p>
+      <div class="experiment">
+        <label for="interval" data-text="interval"></label>
+        <output id="intervalValue" for="interval"></output>
+        <input id="interval" type="range" min="1" max="60" value="40">
+        <p data-text="discuss"></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

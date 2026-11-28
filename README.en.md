@@ -2,6 +2,8 @@
 
 [日本語](./README.md) · [한국어](./README.ko.md) · **English**
 
+[Try the demos](./guides/en.md) · [Arrival-to-return itinerary](./schedule/en.md) · [Student workshops](./training/en.md) · [Preparation plan](./PLAN.en.md)
+
 Where would you send one extra bus? Looking at the same figures, one student might want to get 12 passengers on board immediately. Another might choose to shorten a long wait for five people. After hearing about each other’s commutes, the students change one assumption and test their choices again. We propose a hackathon built around this exchange for faculty at the two participating universities.
 
 ## Try the three methods
@@ -28,4 +30,4 @@ All three demos use fictional data. Students record why they changed a value. If
 
 - We propose six team deliverables: a problem and target group, data and reasons for assumptions, reproducible steps, a prototype, results compared on a stated metric, and limitations with a next improvement. The rationale for the tool choice and contributions from students at both universities are common assessment criteria.
 - We invite discussion of recruitment, mixed-team size and working languages, local facilitators, workshop time, devices and connectivity. We propose that students prepare personal Google and GitHub accounts and check access to the tools they plan to use.
-- The proposal allows 60–90 minutes of on-campus technical preparation at each university before travel. Materials for these workshops will be added to this repository in all three languages. The demo guide can already be used to practice predicting, trying and retesting.
+- Before travel, every student takes three workshops (60–90 minutes each), builds a small app in each, and asks a partner to reproduce the results. At the hackathon each team chooses one method to suit its question.
